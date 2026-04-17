@@ -1,0 +1,10 @@
+{
+  "name": "laporsampah-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Workspace launcher untuk TrashReport",
+  "scripts": {
+    "start": "npm --prefix \"./lapor-sampah/backend\" start",
+    "dev": "npm --prefix \"./lapor-sampah/backend\" run dev"
+  }
+}

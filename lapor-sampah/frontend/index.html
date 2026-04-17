@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrashReport - Smart Waste Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-gradient"></div>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="app-shell">
+      <header class="hero">
+        <p class="hero-pill">Dashboard Awal</p>
+        <h1>TrashReport</h1>
+        <p class="hero-subtitle">
+          Platform premium untuk pelaporan sampah kota secara real-time.
+        </p>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-label">Total Laporan</p>
+            <h3 id="totalReports">0</h3>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Laporan Hari Ini</p>
+            <h3 id="todayReports">0</h3>
+          </article>
+          <article class="stat-card">
+            <p class="stat-label">Status Platform</p>
+            <h3 class="online">Online</h3>
+          </article>
+        </section>
+      </header>
+
+      <section class="content-grid">
+        <section class="glass-card form-card">
+          <h2>Kirim Laporan Sampah</h2>
+          <form id="reportForm">
+            <label for="deskripsi">Deskripsi</label>
+            <textarea
+              id="deskripsi"
+              name="deskripsi"
+              rows="4"
+              placeholder="Contoh: Tumpukan sampah di dekat taman kota..."
+              required
+            ></textarea>
+
+            <label for="foto">Upload Foto</label>
+            <input id="foto" name="foto" type="file" accept="image/*" required />
+
+            <button type="submit" id="submitBtn">Kirim Laporan</button>
+            <p id="formMessage" class="message"></p>
+          </form>
+        </section>
+
+        <section class="glass-card reports-card">
+          <div class="reports-header">
+            <h2>Daftar Laporan</h2>
+            <button id="refreshBtn" type="button">Refresh</button>
+          </div>
+
+          <div id="reportsList" class="reports-list">
+            <p class="empty-state">Belum ada laporan.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
